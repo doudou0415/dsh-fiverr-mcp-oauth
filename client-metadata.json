@@ -1,13 +1,18 @@
 {
-  "client_id": "https://doudou0415.github.io/dsh-fiverr-mcp-oauth/client-metadata.json",
+  "client_id": "https://cdn.jsdelivr.net/gh/doudou0415/dsh-fiverr-mcp-oauth@main/client-metadata.json",
   "client_name": "DSH Fiverr MCP Bridge",
   "client_uri": "https://github.com/doudou0415/dsh-fiverr-mcp-oauth",
   "redirect_uris": [
     "http://localhost:17815/oauth/callback",
     "http://127.0.0.1:17815/oauth/callback"
   ],
-  "grant_types": ["authorization_code", "refresh_token"],
-  "response_types": ["code"],
+  "grant_types": [
+    "authorization_code",
+    "refresh_token"
+  ],
+  "response_types": [
+    "code"
+  ],
   "token_endpoint_auth_method": "none",
   "scope": "checkout_read inbox_read order_read"
 }
